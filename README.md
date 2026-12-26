@@ -1,6 +1,6 @@
 # Rahmatulloh Toirov
 
-I study multilingual search and AI agent reliability. I’m a software engineering student at the American University of Technology, and I build evaluation tools in Uzbek and English.
+I’m a software engineering student at the American University of Technology. I build benchmarks and interactive tools to study where language models, search systems and AI agents make mistakes.
 
 [**Research portfolio**](https://rahmatullohtoirov.github.io/) · [Hugging Face](https://huggingface.co/RahmatullohToirov) · [LinkedIn](https://www.linkedin.com/in/rahmatullohtoirov)
 
@@ -16,4 +16,4 @@ Changing an apostrophe moved the right passage from **186th to 14th** for one Uz
 - **[Test a model’s reasoning](https://huggingface.co/spaces/RahmatullohToirov/speaking-order)** — Remove a clue from a logic puzzle and see when a confident answer becomes unjustified.
 - **[Replay a failed booking](https://huggingface.co/spaces/RahmatullohToirov/gatecheck-lab)** — Decide whether an agent booked twice before seeing the reservation records.
 
-I welcome independent replications and feedback on the Uzbek and English examples. If a translation changes the meaning, please share the example ID and your reading in the project’s issue tracker.
+If you reproduce an experiment or find a case I missed, I’d love to hear about it. Open an issue in the project’s repository with the example ID or the steps you took.
