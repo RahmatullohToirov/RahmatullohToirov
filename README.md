@@ -12,6 +12,14 @@ I found that a Hugging Face Course example counted three sequences twice when I 
 
 [Change the order](https://rahmatullohtoirov.github.io/loss.html) · [Run the CPU test](https://github.com/RahmatullohToirov/rahmatullohtoirov.github.io/tree/main/studies/loss)
 
+## Open-source contributions
+
+- [Google FLEURS · Dataset card PR #36](https://huggingface.co/datasets/google/fleurs/discussions/36) — I checked metadata for 2,541 recordings to keep alternate readings of the same sentence out of retrieval negatives.
+- [Hugging Face Course · PR #1424](https://github.com/huggingface/course/pull/1424) — I proposed weighting evaluation loss by the number of masked tokens and tested 24 CPU configurations.
+- [JiWER · Code review on #141](https://github.com/jitsi/jiwer/pull/141#discussion_r5074533591) — I shared a [patch and regression test](https://github.com/RahmatullohToirov/jiwer/commit/1fc7f859bfb40606487cccac48ffe287a0e4b8d3) for a word substitution that changed prefixes in six Uzbek prompts.
+
+[Reproduce the three checks](https://github.com/RahmatullohToirov/rahmatullohtoirov.github.io/tree/main/studies/contributions)
+
 ## Same total, different tasks
 
 In a reanalysis of published τ²-bench simulations, I counted a task as passing if o4-mini solved it at least three times in four tries. Working alone without a supplied plan, the agent passed **78 of 114 tasks** under each policy. Four tasks passed only with the workflow and four only without it.
