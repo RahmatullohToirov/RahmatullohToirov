@@ -14,11 +14,13 @@ I found that a Hugging Face Course example counted three sequences twice when I 
 
 ## Open-source contributions
 
+- [TorchEval · Proposed fix #252](https://github.com/meta-pytorch/torcheval/pull/252) — I traced a weighted AUROC failure to sample weights left on the GPU. My [480 checks](https://github.com/RahmatullohToirov/rahmatullohtoirov.github.io/tree/main/studies/contributions#torcheval-weighted-auroc) matched scikit-learn and a direct count of positive-negative pairs.
+- [JiWER · Code review on #141](https://github.com/jitsi/jiwer/pull/141#discussion_r5074533591) — I found six unintended substitutions in Uzbek speech transcripts. The [author revised the patch](https://github.com/jitsi/jiwer/pull/141#discussion_r5074604477), and I [verified the change](https://github.com/jitsi/jiwer/pull/141#discussion_r5075165426) on all 345 distinct prompts.
+- [TorchMetrics · Code review on #3808](https://github.com/Lightning-AI/torchmetrics/pull/3808#discussion_r5074853672) — I tested a faster reciprocal rank calculation for tied scores against [2,928 exhaustive cases](https://github.com/RahmatullohToirov/rahmatullohtoirov.github.io/tree/main/studies/contributions#torchmetrics-reciprocal-rank).
 - [Google FLEURS · Dataset card PR #36](https://huggingface.co/datasets/google/fleurs/discussions/36) — I checked metadata for 2,541 recordings to keep alternate readings of the same sentence out of retrieval negatives.
 - [Hugging Face Course · PR #1424](https://github.com/huggingface/course/pull/1424) — I proposed weighting evaluation loss by the number of masked tokens and tested 24 CPU configurations.
-- [JiWER · Code review on #141](https://github.com/jitsi/jiwer/pull/141#discussion_r5074533591) — I shared a [patch and regression test](https://github.com/RahmatullohToirov/jiwer/commit/1fc7f859bfb40606487cccac48ffe287a0e4b8d3) for a word substitution that changed prefixes in six Uzbek prompts.
 
-[Reproduce the three checks](https://github.com/RahmatullohToirov/rahmatullohtoirov.github.io/tree/main/studies/contributions)
+[Reproduce the checks](https://github.com/RahmatullohToirov/rahmatullohtoirov.github.io/tree/main/studies/contributions)
 
 ## Same total, different tasks
 
