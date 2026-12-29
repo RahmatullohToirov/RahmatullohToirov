@@ -6,6 +6,14 @@ I build benchmarks and interactive tools to study how search systems, language m
 
 [**Six findings with evidence**](https://rahmatullohtoirov.github.io/findings.html) · [One-page research brief (PDF)](https://rahmatullohtoirov.github.io/rahmatulloh-toirov-research.pdf)
 
+## [EvalIntegrity](https://github.com/RahmatullohToirov/evalintegrity)
+
+Can counting a few tasks twice change which agent wins? I built a Python tool that checks distributed evaluation results for missing, repeated or changed rows.
+
+In a replay of 114 τ²-bench tasks, one GPT-4.1 policy led **65 to 64**. In one ordering, counting 14 padding rows gave the other policy a **74 to 71** lead. Removing those rows restored the original result. Only one of eight policy comparisons could flip under the conditions I tested.
+
+[Run the offline demo](https://github.com/RahmatullohToirov/evalintegrity#try-it-in-30-seconds) · [Inspect the 114 tasks](https://github.com/RahmatullohToirov/evalintegrity/blob/main/study/witness.csv) · [Download the Python package](https://github.com/RahmatullohToirov/evalintegrity/releases/latest)
+
 ## When five examples count as eight
 
 I found that a Hugging Face Course example counted three sequences twice when I ran it on two CPU processes. Just reordering the five inputs changed the validation loss. I [proposed a fix for Chapter 7](https://github.com/huggingface/course/pull/1420) and tested all **120 orders**. On both one and two processes, the result matched the reference to six decimal places.
