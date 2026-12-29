@@ -8,11 +8,13 @@ I build benchmarks and interactive tools to study how search systems, language m
 
 ## [EvalIntegrity](https://github.com/RahmatullohToirov/evalintegrity)
 
-Can counting a few tasks twice change which agent wins? I built a Python tool that checks distributed evaluation results for missing, repeated or changed rows.
+I built a Python tool to check whether an evaluation counts each example once and gives it the intended weight.
 
-In a replay of 114 τ²-bench tasks, one GPT-4.1 policy led **65 to 64**. In one ordering, counting 14 padding rows gave the other policy a **74 to 71** lead. Removing those rows restored the original result. Only one of eight policy comparisons could flip under the conditions I tested.
+**Should each question count equally, or each subject?** I compared Olmo and Llama on 11,759 English MMLU-ProX questions. Switching between the two rules changed the winner in [4 of 91 subject pairs](https://github.com/RahmatullohToirov/evalintegrity/blob/v0.3.0/study/mmlu_prox/README.md#does-each-subject-get-one-vote). All four included Math. Llama led under both rules across all 14 subjects combined.
 
-[Run the offline demo](https://github.com/RahmatullohToirov/evalintegrity#try-it-in-30-seconds) · [Inspect the 114 tasks](https://github.com/RahmatullohToirov/evalintegrity/blob/main/study/witness.csv) · [Download the Python package](https://github.com/RahmatullohToirov/evalintegrity/releases/latest)
+**Can padding change the winner?** In a [replay of 114 τ²-bench tasks](https://github.com/RahmatullohToirov/evalintegrity/tree/main/study), one GPT-4.1 policy led 65 to 64. I chose an order where counting 14 repeated tasks gave the other policy a 74 to 71 lead. Only one of the eight comparisons I tested could flip this way.
+
+[Install from PyPI](https://pypi.org/project/evalintegrity-audit/) · [Run the offline demo](https://github.com/RahmatullohToirov/evalintegrity#try-it-in-30-seconds) · [Check a PyTorch loss](https://github.com/RahmatullohToirov/evalintegrity/blob/main/docs/reductions.md#token-losses-in-pytorch)
 
 ## When five examples count as eight
 
