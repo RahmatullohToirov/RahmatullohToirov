@@ -8,14 +8,14 @@ I build tools for testing AI agents and language models. I’m interested in the
 
 I reanalyzed published τ²-bench results for o4-mini working alone on 114 telecom tasks. With a detailed workflow, it succeeded on **329 of 456 attempts**, up from 307. But it solved **58 tasks on all four tries**, down from 69. Sixteen tasks lost their perfect record and five gained one.
 
-I built [Gatecheck](https://github.com/RahmatullohToirov/gatecheck-agent-reliability) to find which tasks changed. [Explore the original runs](https://rahmatullohtoirov.github.io/gatecheck-agent-reliability/reliability.html#o4-mini/solo/none) or [install the Python package](https://github.com/RahmatullohToirov/gatecheck-agent-reliability/releases/tag/python-v0.6.0) and [compare your own agent](https://github.com/RahmatullohToirov/gatecheck-agent-reliability/blob/main/COMPARE.md).
+I built [Gatecheck](https://github.com/RahmatullohToirov/gatecheck-agent-reliability) to find which tasks changed. [Explore the original runs](https://rahmatullohtoirov.github.io/gatecheck-agent-reliability/reliability.html#o4-mini/solo/none) or [install Paired Agent Runs from PyPI](https://pypi.org/project/paired-agent-runs/) and [compare your own agent](https://github.com/RahmatullohToirov/gatecheck-agent-reliability/blob/main/COMPARE.md).
 
 ## More tools
 
 | Project | What you can try |
 | --- | --- |
 | [Prefix Lab](https://github.com/RahmatullohToirov/qwen-prefix-benchmark) | [Compare CPU timings](https://rahmatullohtoirov.github.io/qwen-prefix-benchmark/platforms.html) and see when splitting a prompt changes the answer. |
-| [Inkrelay](https://github.com/RahmatullohToirov/inkrelay-human-in-the-loop) | [Review handwritten digits](https://rahmatullohtoirov.github.io/inkrelay-human-in-the-loop/digits.html) or [install the library](https://github.com/RahmatullohToirov/inkrelay-human-in-the-loop/releases/tag/python-v0.5.0) to [review your own classifier’s predictions](https://github.com/RahmatullohToirov/inkrelay-human-in-the-loop/blob/main/GUIDE.md#review-class-probabilities). |
+| [Inkrelay](https://github.com/RahmatullohToirov/inkrelay-human-in-the-loop) | [Review handwritten digits](https://rahmatullohtoirov.github.io/inkrelay-human-in-the-loop/digits.html) or [install Classifier Review from PyPI](https://pypi.org/project/classifier-review/) to [review your own classifier’s predictions](https://github.com/RahmatullohToirov/inkrelay-human-in-the-loop/blob/main/GUIDE.md#review-class-probabilities). |
 | [EvalIntegrity](https://github.com/RahmatullohToirov/evalintegrity) | [Check whether each example counts once](https://pypi.org/project/evalintegrity-audit/) and receives its intended weight. |
 | [Grantly](https://github.com/RahmatullohToirov/grantly-uz) | [Search scholarships](https://grantly.uz/#directory), check university sources and save deadlines. |
 
